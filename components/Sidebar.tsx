@@ -1,7 +1,7 @@
 "use client"
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
-import { MessageSquare, FileText, Activity, LayoutDashboard, History, Settings, HelpCircle, LogOut, Microscope, Plus, MapPin } from 'lucide-react'
+import { MessageSquare, FileText, Activity, LayoutDashboard, History, Settings, HelpCircle, LogOut, Microscope, Plus, MapPin, CalendarPlus } from 'lucide-react'
 import { Suspense } from 'react'
 
 function SidebarContent() {
@@ -15,6 +15,7 @@ function SidebarContent() {
     { name: 'Imaging', href: '?tab=image', tab: 'image', icon: Microscope },
     { name: 'History', href: '?tab=history', tab: 'history', icon: History },
     { name: 'Location', href: '?tab=location', tab: 'location', icon: MapPin },
+    { name: 'Book Specialists', href: '?tab=booking', tab: 'booking', icon: CalendarPlus },
     { name: 'Settings', href: '?tab=settings', tab: 'settings', icon: Settings },
   ]
 

@@ -7,6 +7,7 @@ import Dashboard from '@/components/Dashboard'
 import HistoryTab from '@/components/HistoryTab'
 import SettingsTab from '@/components/SettingsTab'
 import LocationTab from '@/components/LocationTab'
+import BookingTab from '@/components/BookingTab'
 import { Suspense } from 'react'
 
 function HomeContent() {
@@ -22,6 +23,7 @@ function HomeContent() {
       {tab === 'history' && <HistoryTab />}
       {tab === 'settings' && <SettingsTab />}
       {tab === 'location' && <LocationTab />}
+      {tab === 'booking' && <BookingTab />}
     </div>
   )
 }

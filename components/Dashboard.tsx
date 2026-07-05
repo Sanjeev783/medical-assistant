@@ -1,5 +1,5 @@
 "use client"
-import { Search, Bot, Bell, MessageSquare, FileUp, BrainCircuit, Activity, BarChart3, ChevronDown } from 'lucide-react'
+import { Search, Bot, Bell, MessageSquare, FileUp, BrainCircuit, Activity, BarChart3, ChevronDown, CalendarPlus } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -76,7 +76,7 @@ export default function Dashboard() {
         </div>
 
         {/* Quick Actions */}
-        <div className="grid grid-cols-3 gap-6">
+        <div className="grid grid-cols-4 gap-6">
           <Link href="?tab=chat" className="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow group">
             <div className="w-12 h-12 rounded-2xl bg-brand-purple-light flex items-center justify-center text-brand-purple mb-4 group-hover:scale-110 transition-transform">
               <MessageSquare className="w-6 h-6" />
@@ -97,6 +97,13 @@ export default function Dashboard() {
             </div>
             <h3 className="text-lg font-bold text-slate-800 mb-2">Analyze Medical Scan</h3>
             <p className="text-sm text-slate-500">Run high-fidelity neural networks on MRI, CT, or X-Ray imagery.</p>
+          </Link>
+          <Link href="?tab=booking" className="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow group">
+            <div className="w-12 h-12 rounded-2xl bg-[#E8F8F5] flex items-center justify-center text-safe-green mb-4 group-hover:scale-110 transition-transform">
+              <CalendarPlus className="w-6 h-6" />
+            </div>
+            <h3 className="text-lg font-bold text-slate-800 mb-2">Book a Specialist</h3>
+            <p className="text-sm text-slate-500">Find and schedule appointments with doctors at affiliated hospitals.</p>
           </Link>
         </div>
 
